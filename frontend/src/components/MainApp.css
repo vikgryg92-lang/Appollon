@@ -1,0 +1,30 @@
+.main-app {
+  display: flex;
+  height: 100vh;
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.main-app > * {
+  border-right: 1px solid var(--border-color);
+}
+
+.main-app > *:last-child {
+  border-right: none;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .main-app {
+    flex-direction: column;
+  }
+  
+  .main-app > * {
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+  }
+  
+  .main-app > *:last-child {
+    border-bottom: none;
+  }
+}
