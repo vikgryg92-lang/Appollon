@@ -250,12 +250,15 @@
 
 .mic-button {
   color: var(--text-secondary);
-  hover:color: var(--text-primary);
   border-radius: 50%;
   width: 32px;
   height: 32px;
   padding: 0;
   transition: all 0.2s ease;
+}
+
+.mic-button:hover {
+  color: var(--text-primary);
 }
 
 .mic-button.recording {
