@@ -12,14 +12,8 @@
   border-bottom: 1px solid var(--border-color);
 }
 
-.profile-button {
-  width: 100%;
-  justify-content: space-between;
-  padding: 8px 12px;
-  height: auto;
+.profile-button:hover {
   background-color: var(--bg-tertiary);
-
-  border-radius: 8px;
 }
 
 .sidebar-nav {
