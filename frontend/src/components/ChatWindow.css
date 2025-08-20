@@ -209,10 +209,13 @@
 
 .input-action {
   color: var(--text-secondary);
-  hover:color: var(--text-primary);
-  hover:background-color: var(--bg-tertiary);
   padding: 8px;
   border-radius: 50%;
+}
+
+.input-action:hover {
+  color: var(--text-primary);
+  background-color: var(--bg-tertiary);
 }
 
 .message-input {
